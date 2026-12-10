@@ -1,0 +1,98 @@
+2026-12-09 15:53:06,079 P9778 INFO FuxiCTR version: 2.3.9
+2026-12-09 15:53:06,079 P9778 INFO Params: {
+    "batch_norm": "False",
+    "batch_size": "4096",
+    "data_format": "csv",
+    "data_root": "/root/autodl-tmp/DeepFM_torch/data/Movielens",
+    "dataset_id": "movielenslatest_x1_233328b6",
+    "debug_mode": "False",
+    "dnn_activations": "relu",
+    "dnn_hidden_units": "[300, 300, 300]",
+    "early_stop_patience": "2",
+    "embedding_dim": "40",
+    "embedding_regularizer": "0",
+    "epochs": "100",
+    "eval_steps": "None",
+    "feature_cols": "[{'name': ['user_id', 'item_id', 'tag_id'], 'active': True, 'dtype': 'float', 'type': 'categorical'}]",
+    "feature_config": "None",
+    "feature_specs": "None",
+    "gpu": "0",
+    "group_id": "None",
+    "label_col": "{'name': 'label', 'dtype': 'float'}",
+    "learning_rate": "0.001",
+    "loss": "binary_crossentropy",
+    "metrics": "['AUC', 'logloss']",
+    "min_categr_count": "1",
+    "model": "DCN",
+    "model_id": "DCN_movielenslatest_x1",
+    "model_root": "./checkpoints/DCN_movielenslatest_x1/",
+    "monitor": "AUC",
+    "monitor_mode": "max",
+    "net_dropout": "0",
+    "net_regularizer": "0",
+    "num_cross_layers": "3",
+    "num_workers": "3",
+    "optimizer": "adam",
+    "pickle_feature_encoder": "True",
+    "save_best_only": "True",
+    "seed": "2021",
+    "shuffle": "True",
+    "task": "binary_classification",
+    "test_data": "/root/autodl-tmp/DeepFM_torch/data/Movielens/MovielensLatest_x1/test.csv",
+    "train_data": "/root/autodl-tmp/DeepFM_torch/data/Movielens/MovielensLatest_x1/train.csv",
+    "use_features": "None",
+    "valid_data": "/root/autodl-tmp/DeepFM_torch/data/Movielens/MovielensLatest_x1/valid.csv",
+    "verbose": "1"
+}
+2026-12-09 15:53:06,080 P9778 INFO Set up feature processor...
+2026-12-09 15:53:06,080 P9778 WARNING Skip rebuilding /root/autodl-tmp/DeepFM_torch/data/Movielens/movielenslatest_x1_233328b6/feature_map.json. Please delete it manually if rebuilding is required.
+2026-12-09 15:53:06,080 P9778 INFO Load feature_map from json: /root/autodl-tmp/DeepFM_torch/data/Movielens/movielenslatest_x1_233328b6/feature_map.json
+2026-12-09 15:53:06,081 P9778 INFO Set column index...
+2026-12-09 15:53:06,081 P9778 INFO Feature specs: {
+    "item_id": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 23606}",
+    "tag_id": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 49659}",
+    "user_id": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 16977}"
+}
+2026-12-09 15:53:07,457 P9778 INFO Total number of parameters: 3827721.
+2026-12-09 15:53:07,457 P9778 INFO Loading datasets...
+2026-12-09 15:53:07,574 P9778 INFO Train samples: total/1404801, blocks/1
+2026-12-09 15:53:07,604 P9778 INFO Validation samples: total/401372, blocks/1
+2026-12-09 15:53:07,604 P9778 INFO Loading train and validation data done.
+2026-12-09 15:53:07,604 P9778 INFO Start training: 343 batches/epoch
+2026-12-09 15:53:07,604 P9778 INFO ************ Epoch=1 start ************
+2026-12-09 15:53:10,441 P9778 INFO Train loss: 0.321292
+2026-12-09 15:53:10,442 P9778 INFO Evaluation @epoch 1 - batch 343: 
+2026-12-09 15:53:11,278 P9778 INFO [Metrics] AUC: 0.941843
+2026-12-09 15:53:11,278 P9778 INFO Save best model: monitor(max)=0.941843
+2026-12-09 15:53:11,334 P9778 INFO ************ Epoch=1 end ************
+2026-12-09 15:53:14,084 P9778 INFO Train loss: 0.246648
+2026-12-09 15:53:14,085 P9778 INFO Evaluation @epoch 2 - batch 343: 
+2026-12-09 15:53:14,892 P9778 INFO [Metrics] AUC: 0.948879
+2026-12-09 15:53:14,892 P9778 INFO Save best model: monitor(max)=0.948879
+2026-12-09 15:53:15,016 P9778 INFO ************ Epoch=2 end ************
+2026-12-09 15:53:17,447 P9778 INFO Train loss: 0.187461
+2026-12-09 15:53:17,447 P9778 INFO Evaluation @epoch 3 - batch 343: 
+2026-12-09 15:53:18,284 P9778 INFO [Metrics] AUC: 0.949884
+2026-12-09 15:53:18,285 P9778 INFO Save best model: monitor(max)=0.949884
+2026-12-09 15:53:18,384 P9778 INFO ************ Epoch=3 end ************
+2026-12-09 15:53:20,851 P9778 INFO Train loss: 0.125390
+2026-12-09 15:53:20,851 P9778 INFO Evaluation @epoch 4 - batch 343: 
+2026-12-09 15:53:21,637 P9778 INFO [Metrics] AUC: 0.948352
+2026-12-09 15:53:21,637 P9778 INFO Monitor(max)=0.948352 STOP!
+2026-12-09 15:53:21,637 P9778 INFO Reduce learning rate on plateau: 0.000100
+2026-12-09 15:53:21,676 P9778 INFO ************ Epoch=4 end ************
+2026-12-09 15:53:24,129 P9778 INFO Train loss: 0.064770
+2026-12-09 15:53:24,130 P9778 INFO Evaluation @epoch 5 - batch 343: 
+2026-12-09 15:53:24,933 P9778 INFO [Metrics] AUC: 0.947416
+2026-12-09 15:53:24,936 P9778 INFO Monitor(max)=0.947416 STOP!
+2026-12-09 15:53:24,937 P9778 INFO Reduce learning rate on plateau: 0.000010
+2026-12-09 15:53:24,937 P9778 INFO ********* Epoch=5 early stop *********
+2026-12-09 15:53:24,985 P9778 INFO Training finished.
+2026-12-09 15:53:24,985 P9778 INFO Load best model: /root/autodl-tmp/DCN_torch/checkpoints/DCN_movielenslatest_x1/movielenslatest_x1_233328b6/DCN_movielenslatest_x1.model
+2026-12-09 15:53:25,003 P9778 INFO ****** Validation evaluation ******
+2026-12-09 15:53:25,903 P9778 INFO [Metrics] AUC: 0.949884 - logloss: 0.270249
+2026-12-09 15:53:26,096 P9778 INFO ******** Test evaluation ********
+2026-12-09 15:53:26,096 P9778 INFO Loading datasets...
+2026-12-09 15:53:26,119 P9778 INFO Test samples: total/200686, blocks/1
+2026-12-09 15:53:26,120 P9778 INFO Loading test data done.
+2026-12-09 15:53:26,605 P9778 INFO [Metrics] AUC: 0.950477 - logloss: 0.268291

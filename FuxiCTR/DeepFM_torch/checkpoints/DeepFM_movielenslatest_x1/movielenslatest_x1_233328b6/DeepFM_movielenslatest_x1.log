@@ -1,0 +1,118 @@
+2026-12-04 10:48:40,992 P19067 INFO FuxiCTR version: 2.3.9
+2026-12-04 10:48:40,993 P19067 INFO Params: {
+    "batch_norm": "False",
+    "batch_size": "4096",
+    "data_format": "csv",
+    "data_root": "./data/Movielens/",
+    "dataset_id": "movielenslatest_x1_233328b6",
+    "debug_mode": "False",
+    "early_stop_patience": "2",
+    "embedding_dim": "40",
+    "embedding_regularizer": "0",
+    "epochs": "100",
+    "eval_steps": "None",
+    "feature_cols": "[{'name': ['user_id', 'item_id', 'tag_id'], 'active': True, 'dtype': 'float', 'type': 'categorical'}]",
+    "feature_config": "None",
+    "feature_specs": "None",
+    "gpu": "0",
+    "group_id": "None",
+    "hidden_activations": "relu",
+    "hidden_units": "[300, 300, 300]",
+    "label_col": "{'name': 'label', 'dtype': 'float'}",
+    "learning_rate": "0.001",
+    "loss": "binary_crossentropy",
+    "metrics": "['AUC', 'logloss']",
+    "min_categr_count": "1",
+    "model": "DeepFM",
+    "model_id": "DeepFM_movielenslatest_x1",
+    "model_root": "./checkpoints/DeepFM_movielenslatest_x1/",
+    "monitor": "AUC",
+    "monitor_mode": "max",
+    "net_dropout": "0",
+    "net_regularizer": "0",
+    "num_workers": "3",
+    "optimizer": "adam",
+    "pickle_feature_encoder": "True",
+    "save_best_only": "True",
+    "seed": "2021",
+    "shuffle": "True",
+    "task": "binary_classification",
+    "test_data": "./data/Movielens/MovielensLatest_x1/test.csv",
+    "train_data": "./data/Movielens/MovielensLatest_x1/train.csv",
+    "use_features": "None",
+    "valid_data": "./data/Movielens/MovielensLatest_x1/valid.csv",
+    "verbose": "1"
+}
+2026-12-04 10:48:40,993 P19067 INFO Set up feature processor...
+2026-12-04 10:48:40,994 P19067 INFO Reading files: ./data/Movielens/MovielensLatest_x1/train.csv
+2026-12-04 10:48:40,994 P19067 INFO Preprocess feature columns...
+2026-12-04 10:48:41,002 P19067 INFO Fit feature processor...
+2026-12-04 10:48:41,002 P19067 INFO Processing column: {'name': 'user_id', 'active': True, 'dtype': 'float', 'type': 'categorical'}
+2026-12-04 10:48:41,541 P19067 INFO Processing column: {'name': 'item_id', 'active': True, 'dtype': 'float', 'type': 'categorical'}
+2026-12-04 10:48:42,230 P19067 INFO Processing column: {'name': 'tag_id', 'active': True, 'dtype': 'float', 'type': 'categorical'}
+2026-12-04 10:48:43,058 P19067 INFO Set column index...
+2026-12-04 10:48:43,059 P19067 INFO Save feature_map to json: ./data/Movielens/movielenslatest_x1_233328b6/feature_map.json
+2026-12-04 10:48:43,059 P19067 INFO Pickle feature_encode: ./data/Movielens/movielenslatest_x1_233328b6/feature_processor.pkl
+2026-12-04 10:48:43,066 P19067 INFO Save feature_vocab to json: ./data/Movielens/movielenslatest_x1_233328b6/feature_vocab.json
+2026-12-04 10:48:43,189 P19067 INFO Set feature processor done.
+2026-12-04 10:48:43,265 P19067 INFO Transform feature columns to IDs...
+2026-12-04 10:48:45,615 P19067 INFO Saving data to parquet: ./data/Movielens/movielenslatest_x1_233328b6/train.parquet
+2026-12-04 10:48:45,864 P19067 INFO Reading files: ./data/Movielens/MovielensLatest_x1/valid.csv
+2026-12-04 10:48:45,865 P19067 INFO Preprocess feature columns...
+2026-12-04 10:48:45,895 P19067 INFO Transform feature columns to IDs...
+2026-12-04 10:48:46,504 P19067 INFO Saving data to parquet: ./data/Movielens/movielenslatest_x1_233328b6/valid.parquet
+2026-12-04 10:48:46,623 P19067 INFO Reading files: ./data/Movielens/MovielensLatest_x1/test.csv
+2026-12-04 10:48:46,623 P19067 INFO Preprocess feature columns...
+2026-12-04 10:48:46,650 P19067 INFO Transform feature columns to IDs...
+2026-12-04 10:48:46,950 P19067 INFO Saving data to parquet: ./data/Movielens/movielenslatest_x1_233328b6/test.parquet
+2026-12-04 10:48:47,055 P19067 INFO Transform csv data to parquet done.
+2026-12-04 10:48:47,055 P19067 INFO Load feature_map from json: ./data/Movielens/movielenslatest_x1_233328b6/feature_map.json
+2026-12-04 10:48:47,055 P19067 INFO Set column index...
+2026-12-04 10:48:47,056 P19067 INFO Feature specs: {
+    "item_id": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 23606}",
+    "tag_id": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 49659}",
+    "user_id": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 16977}"
+}
+2026-12-04 10:48:48,364 P19067 INFO Total number of parameters: 3917124.
+2026-12-04 10:48:48,365 P19067 INFO Loading datasets...
+2026-12-04 10:48:48,450 P19067 INFO Train samples: total/1404801, blocks/1
+2026-12-04 10:48:48,470 P19067 INFO Validation samples: total/401372, blocks/1
+2026-12-04 10:48:48,470 P19067 INFO Loading train and validation data done.
+2026-12-04 10:48:48,470 P19067 INFO Start training: 343 batches/epoch
+2026-12-04 10:48:48,470 P19067 INFO ************ Epoch=1 start ************
+2026-12-04 10:48:51,269 P19067 INFO Train loss: 0.322639
+2026-12-04 10:48:51,270 P19067 INFO Evaluation @epoch 1 - batch 343: 
+2026-12-04 10:48:52,042 P19067 INFO [Metrics] AUC: 0.941354
+2026-12-04 10:48:52,042 P19067 INFO Save best model: monitor(max)=0.941354
+2026-12-04 10:48:52,101 P19067 INFO ************ Epoch=1 end ************
+2026-12-04 10:48:54,617 P19067 INFO Train loss: 0.246244
+2026-12-04 10:48:54,617 P19067 INFO Evaluation @epoch 2 - batch 343: 
+2026-12-04 10:48:55,402 P19067 INFO [Metrics] AUC: 0.948261
+2026-12-04 10:48:55,403 P19067 INFO Save best model: monitor(max)=0.948261
+2026-12-04 10:48:55,509 P19067 INFO ************ Epoch=2 end ************
+2026-12-04 10:48:57,999 P19067 INFO Train loss: 0.188395
+2026-12-04 10:48:57,999 P19067 INFO Evaluation @epoch 3 - batch 343: 
+2026-12-04 10:48:58,774 P19067 INFO [Metrics] AUC: 0.949861
+2026-12-04 10:48:58,774 P19067 INFO Save best model: monitor(max)=0.949861
+2026-12-04 10:48:58,880 P19067 INFO ************ Epoch=3 end ************
+2026-12-04 10:49:01,372 P19067 INFO Train loss: 0.126022
+2026-12-04 10:49:01,373 P19067 INFO Evaluation @epoch 4 - batch 343: 
+2026-12-04 10:49:02,221 P19067 INFO [Metrics] AUC: 0.948441
+2026-12-04 10:49:02,222 P19067 INFO Monitor(max)=0.948441 STOP!
+2026-12-04 10:49:02,222 P19067 INFO Reduce learning rate on plateau: 0.000100
+2026-12-04 10:49:02,276 P19067 INFO ************ Epoch=4 end ************
+2026-12-04 10:49:05,173 P19067 INFO Train loss: 0.062959
+2026-12-04 10:49:05,173 P19067 INFO Evaluation @epoch 5 - batch 343: 
+2026-12-04 10:49:06,069 P19067 INFO [Metrics] AUC: 0.947218
+2026-12-04 10:49:06,070 P19067 INFO Monitor(max)=0.947218 STOP!
+2026-12-04 10:49:06,070 P19067 INFO Reduce learning rate on plateau: 0.000010
+2026-12-04 10:49:06,070 P19067 INFO ********* Epoch=5 early stop *********
+2026-12-04 10:49:06,117 P19067 INFO Training finished.
+2026-12-04 10:49:06,117 P19067 INFO Load best model: /root/autodl-tmp/DeepFM_torch/checkpoints/DeepFM_movielenslatest_x1/movielenslatest_x1_233328b6/DeepFM_movielenslatest_x1.model
+2026-12-04 10:49:06,129 P19067 INFO ****** Validation evaluation ******
+2026-12-04 10:49:07,011 P19067 INFO [Metrics] AUC: 0.949861 - logloss: 0.276534
+2026-12-04 10:49:07,176 P19067 INFO ******** Test evaluation ********
+2026-12-04 10:49:07,176 P19067 INFO Loading datasets...
+2026-12-04 10:49:07,195 P19067 INFO Test samples: total/200686, blocks/1
+2026-12-04 10:49:07,195 P19067 INFO Loading test data done.
+2026-12-04 10:49:07,685 P19067 INFO [Metrics] AUC: 0.949644 - logloss: 0.276874

@@ -1,0 +1,164 @@
+2026-12-04 12:30:07,438 P24128 INFO FuxiCTR version: 2.3.9
+2026-12-04 12:30:07,438 P24128 INFO Params: {
+    "batch_norm": "False",
+    "batch_size": "4096",
+    "data_format": "csv",
+    "data_root": "./data/Frappe/",
+    "dataset_id": "frappe_x1_47e6e0df",
+    "debug_mode": "False",
+    "early_stop_patience": "2",
+    "embedding_dim": "40",
+    "embedding_regularizer": "0",
+    "epochs": "100",
+    "eval_steps": "None",
+    "feature_cols": "[{'name': ['user', 'item', 'daytime', 'weekday', 'isweekend', 'homework', 'cost', 'weather', 'country', 'city'], 'active': True, 'dtype': 'float', 'type': 'categorical'}]",
+    "feature_config": "None",
+    "feature_specs": "None",
+    "gpu": "0",
+    "group_id": "None",
+    "hidden_activations": "relu",
+    "hidden_units": "[300, 300, 300]",
+    "label_col": "{'name': 'label', 'dtype': 'float'}",
+    "learning_rate": "0.001",
+    "loss": "binary_crossentropy",
+    "metrics": "['AUC', 'logloss']",
+    "min_categr_count": "1",
+    "model": "DeepFM",
+    "model_id": "DeepFM_frappe_x1",
+    "model_root": "./checkpoints/DeepFM_frappe_x1/",
+    "monitor": "AUC",
+    "monitor_mode": "max",
+    "net_dropout": "0",
+    "net_regularizer": "0",
+    "num_workers": "3",
+    "optimizer": "adam",
+    "pickle_feature_encoder": "True",
+    "save_best_only": "True",
+    "seed": "2021",
+    "shuffle": "True",
+    "task": "binary_classification",
+    "test_data": "./data/Frappe/Frappe_x1/test.csv",
+    "train_data": "./data/Frappe/Frappe_x1/train.csv",
+    "use_features": "None",
+    "valid_data": "./data/Frappe/Frappe_x1/valid.csv",
+    "verbose": "1"
+}
+2026-12-04 12:30:07,439 P24128 INFO Set up feature processor...
+2026-12-04 12:30:07,440 P24128 WARNING Skip rebuilding ./data/Frappe/frappe_x1_47e6e0df/feature_map.json. Please delete it manually if rebuilding is required.
+2026-12-04 12:30:07,440 P24128 INFO Load feature_map from json: ./data/Frappe/frappe_x1_47e6e0df/feature_map.json
+2026-12-04 12:30:07,440 P24128 INFO Set column index...
+2026-12-04 12:30:07,440 P24128 INFO Feature specs: {
+    "city": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 235}",
+    "cost": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 4}",
+    "country": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 82}",
+    "daytime": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 9}",
+    "homework": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 5}",
+    "isweekend": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 4}",
+    "item": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 4084}",
+    "user": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 956}",
+    "weather": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 11}",
+    "weekday": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 9}"
+}
+2026-12-04 12:30:08,942 P24128 INFO Total number of parameters: 522561.
+2026-12-04 12:30:08,942 P24128 INFO Loading datasets...
+2026-12-04 12:30:08,990 P24128 INFO Train samples: total/202027, blocks/1
+2026-12-04 12:30:09,000 P24128 INFO Validation samples: total/57722, blocks/1
+2026-12-04 12:30:09,000 P24128 INFO Loading train and validation data done.
+2026-12-04 12:30:09,000 P24128 INFO Start training: 50 batches/epoch
+2026-12-04 12:30:09,000 P24128 INFO ************ Epoch=1 start ************
+2026-12-04 12:30:09,985 P24128 INFO Train loss: 0.464779
+2026-12-04 12:30:09,985 P24128 INFO Evaluation @epoch 1 - batch 50: 
+2026-12-04 12:30:10,232 P24128 INFO [Metrics] AUC: 0.935243
+2026-12-04 12:30:10,233 P24128 INFO Save best model: monitor(max)=0.935243
+2026-12-04 12:30:10,268 P24128 INFO ************ Epoch=1 end ************
+2026-12-04 12:30:10,887 P24128 INFO Train loss: 0.274799
+2026-12-04 12:30:10,888 P24128 INFO Evaluation @epoch 2 - batch 50: 
+2026-12-04 12:30:11,163 P24128 INFO [Metrics] AUC: 0.939926
+2026-12-04 12:30:11,164 P24128 INFO Save best model: monitor(max)=0.939926
+2026-12-04 12:30:11,204 P24128 INFO ************ Epoch=2 end ************
+2026-12-04 12:30:11,859 P24128 INFO Train loss: 0.262538
+2026-12-04 12:30:11,859 P24128 INFO Evaluation @epoch 3 - batch 50: 
+2026-12-04 12:30:12,094 P24128 INFO [Metrics] AUC: 0.941420
+2026-12-04 12:30:12,094 P24128 INFO Save best model: monitor(max)=0.941420
+2026-12-04 12:30:12,134 P24128 INFO ************ Epoch=3 end ************
+2026-12-04 12:30:12,758 P24128 INFO Train loss: 0.255787
+2026-12-04 12:30:12,759 P24128 INFO Evaluation @epoch 4 - batch 50: 
+2026-12-04 12:30:12,987 P24128 INFO [Metrics] AUC: 0.943600
+2026-12-04 12:30:12,988 P24128 INFO Save best model: monitor(max)=0.943600
+2026-12-04 12:30:13,028 P24128 INFO ************ Epoch=4 end ************
+2026-12-04 12:30:13,607 P24128 INFO Train loss: 0.239206
+2026-12-04 12:30:13,607 P24128 INFO Evaluation @epoch 5 - batch 50: 
+2026-12-04 12:30:13,880 P24128 INFO [Metrics] AUC: 0.950611
+2026-12-04 12:30:13,881 P24128 INFO Save best model: monitor(max)=0.950611
+2026-12-04 12:30:13,925 P24128 INFO ************ Epoch=5 end ************
+2026-12-04 12:30:14,646 P24128 INFO Train loss: 0.209121
+2026-12-04 12:30:14,646 P24128 INFO Evaluation @epoch 6 - batch 50: 
+2026-12-04 12:30:14,875 P24128 INFO [Metrics] AUC: 0.958264
+2026-12-04 12:30:14,876 P24128 INFO Save best model: monitor(max)=0.958264
+2026-12-04 12:30:14,919 P24128 INFO ************ Epoch=6 end ************
+2026-12-04 12:30:15,521 P24128 INFO Train loss: 0.179915
+2026-12-04 12:30:15,521 P24128 INFO Evaluation @epoch 7 - batch 50: 
+2026-12-04 12:30:15,776 P24128 INFO [Metrics] AUC: 0.961823
+2026-12-04 12:30:15,777 P24128 INFO Save best model: monitor(max)=0.961823
+2026-12-04 12:30:15,818 P24128 INFO ************ Epoch=7 end ************
+2026-12-04 12:30:16,469 P24128 INFO Train loss: 0.157654
+2026-12-04 12:30:16,470 P24128 INFO Evaluation @epoch 8 - batch 50: 
+2026-12-04 12:30:16,701 P24128 INFO [Metrics] AUC: 0.965830
+2026-12-04 12:30:16,702 P24128 INFO Save best model: monitor(max)=0.965830
+2026-12-04 12:30:16,744 P24128 INFO ************ Epoch=8 end ************
+2026-12-04 12:30:17,320 P24128 INFO Train loss: 0.138282
+2026-12-04 12:30:17,321 P24128 INFO Evaluation @epoch 9 - batch 50: 
+2026-12-04 12:30:17,554 P24128 INFO [Metrics] AUC: 0.968365
+2026-12-04 12:30:17,555 P24128 INFO Save best model: monitor(max)=0.968365
+2026-12-04 12:30:17,599 P24128 INFO ************ Epoch=9 end ************
+2026-12-04 12:30:18,200 P24128 INFO Train loss: 0.119275
+2026-12-04 12:30:18,200 P24128 INFO Evaluation @epoch 10 - batch 50: 
+2026-12-04 12:30:18,473 P24128 INFO [Metrics] AUC: 0.971254
+2026-12-04 12:30:18,474 P24128 INFO Save best model: monitor(max)=0.971254
+2026-12-04 12:30:18,517 P24128 INFO ************ Epoch=10 end ************
+2026-12-04 12:30:19,110 P24128 INFO Train loss: 0.101527
+2026-12-04 12:30:19,111 P24128 INFO Evaluation @epoch 11 - batch 50: 
+2026-12-04 12:30:19,359 P24128 INFO [Metrics] AUC: 0.972163
+2026-12-04 12:30:19,360 P24128 INFO Save best model: monitor(max)=0.972163
+2026-12-04 12:30:19,402 P24128 INFO ************ Epoch=11 end ************
+2026-12-04 12:30:20,002 P24128 INFO Train loss: 0.088564
+2026-12-04 12:30:20,002 P24128 INFO Evaluation @epoch 12 - batch 50: 
+2026-12-04 12:30:20,262 P24128 INFO [Metrics] AUC: 0.972697
+2026-12-04 12:30:20,263 P24128 INFO Save best model: monitor(max)=0.972697
+2026-12-04 12:30:20,305 P24128 INFO ************ Epoch=12 end ************
+2026-12-04 12:30:20,931 P24128 INFO Train loss: 0.077980
+2026-12-04 12:30:20,931 P24128 INFO Evaluation @epoch 13 - batch 50: 
+2026-12-04 12:30:21,187 P24128 INFO [Metrics] AUC: 0.973955
+2026-12-04 12:30:21,188 P24128 INFO Save best model: monitor(max)=0.973955
+2026-12-04 12:30:21,229 P24128 INFO ************ Epoch=13 end ************
+2026-12-04 12:30:21,906 P24128 INFO Train loss: 0.069335
+2026-12-04 12:30:21,906 P24128 INFO Evaluation @epoch 14 - batch 50: 
+2026-12-04 12:30:22,137 P24128 INFO [Metrics] AUC: 0.974333
+2026-12-04 12:30:22,137 P24128 INFO Save best model: monitor(max)=0.974333
+2026-12-04 12:30:22,179 P24128 INFO ************ Epoch=14 end ************
+2026-12-04 12:30:22,744 P24128 INFO Train loss: 0.061399
+2026-12-04 12:30:22,744 P24128 INFO Evaluation @epoch 15 - batch 50: 
+2026-12-04 12:30:22,978 P24128 INFO [Metrics] AUC: 0.974384
+2026-12-04 12:30:22,979 P24128 INFO Save best model: monitor(max)=0.974384
+2026-12-04 12:30:23,019 P24128 INFO ************ Epoch=15 end ************
+2026-12-04 12:30:23,570 P24128 INFO Train loss: 0.054545
+2026-12-04 12:30:23,571 P24128 INFO Evaluation @epoch 16 - batch 50: 
+2026-12-04 12:30:23,830 P24128 INFO [Metrics] AUC: 0.973768
+2026-12-04 12:30:23,831 P24128 INFO Monitor(max)=0.973768 STOP!
+2026-12-04 12:30:23,831 P24128 INFO Reduce learning rate on plateau: 0.000100
+2026-12-04 12:30:23,863 P24128 INFO ************ Epoch=16 end ************
+2026-12-04 12:30:24,430 P24128 INFO Train loss: 0.041663
+2026-12-04 12:30:24,430 P24128 INFO Evaluation @epoch 17 - batch 50: 
+2026-12-04 12:30:24,678 P24128 INFO [Metrics] AUC: 0.974139
+2026-12-04 12:30:24,679 P24128 INFO Monitor(max)=0.974139 STOP!
+2026-12-04 12:30:24,679 P24128 INFO Reduce learning rate on plateau: 0.000010
+2026-12-04 12:30:24,679 P24128 INFO ********* Epoch=17 early stop *********
+2026-12-04 12:30:24,711 P24128 INFO Training finished.
+2026-12-04 12:30:24,711 P24128 INFO Load best model: /root/autodl-tmp/DeepFM_torch/checkpoints/DeepFM_frappe_x1/frappe_x1_47e6e0df/DeepFM_frappe_x1.model
+2026-12-04 12:30:24,718 P24128 INFO ****** Validation evaluation ******
+2026-12-04 12:30:24,994 P24128 INFO [Metrics] AUC: 0.974384 - logloss: 0.231738
+2026-12-04 12:30:25,134 P24128 INFO ******** Test evaluation ********
+2026-12-04 12:30:25,134 P24128 INFO Loading datasets...
+2026-12-04 12:30:25,144 P24128 INFO Test samples: total/28860, blocks/1
+2026-12-04 12:30:25,144 P24128 INFO Loading test data done.
+2026-12-04 12:30:25,339 P24128 INFO [Metrics] AUC: 0.973142 - logloss: 0.237829

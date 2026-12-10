@@ -1,0 +1,182 @@
+2026-12-09 15:48:35,900 P1303 INFO FuxiCTR version: 2.3.9
+2026-12-09 15:48:35,900 P1303 INFO Params: {
+    "batch_norm": "False",
+    "batch_size": "4096",
+    "data_format": "csv",
+    "data_root": "/root/autodl-tmp/DeepFM_torch/data/Frappe",
+    "dataset_id": "frappe_x1_47e6e0df",
+    "debug_mode": "False",
+    "dnn_activations": "relu",
+    "dnn_hidden_units": "[300, 300, 300]",
+    "early_stop_patience": "2",
+    "embedding_dim": "40",
+    "embedding_regularizer": "0",
+    "epochs": "100",
+    "eval_steps": "None",
+    "feature_cols": "[{'name': ['user', 'item', 'daytime', 'weekday', 'isweekend', 'homework', 'cost', 'weather', 'country', 'city'], 'active': True, 'dtype': 'float', 'type': 'categorical'}]",
+    "feature_config": "None",
+    "feature_specs": "None",
+    "gpu": "0",
+    "group_id": "None",
+    "label_col": "{'name': 'label', 'dtype': 'float'}",
+    "learning_rate": "0.001",
+    "loss": "binary_crossentropy",
+    "metrics": "['AUC', 'logloss']",
+    "min_categr_count": "1",
+    "model": "DCN",
+    "model_id": "DCN_frappe_x1",
+    "model_root": "./checkpoints/DCN_frappe_x1/",
+    "monitor": "AUC",
+    "monitor_mode": "max",
+    "net_dropout": "0",
+    "net_regularizer": "0",
+    "num_cross_layers": "3",
+    "num_workers": "3",
+    "optimizer": "adam",
+    "pickle_feature_encoder": "True",
+    "save_best_only": "True",
+    "seed": "2021",
+    "shuffle": "True",
+    "task": "binary_classification",
+    "test_data": "/root/autodl-tmp/DeepFM_torch/data/Frappe/Frappe_x1/test.csv",
+    "train_data": "/root/autodl-tmp/DeepFM_torch/data/Frappe/Frappe_x1/train.csv",
+    "use_features": "None",
+    "valid_data": "/root/autodl-tmp/DeepFM_torch/data/Frappe/Frappe_x1/valid.csv",
+    "verbose": "1"
+}
+2026-12-09 15:48:35,905 P1303 INFO Set up feature processor...
+2026-12-09 15:48:35,905 P1303 WARNING Skip rebuilding /root/autodl-tmp/DeepFM_torch/data/Frappe/frappe_x1_47e6e0df/feature_map.json. Please delete it manually if rebuilding is required.
+2026-12-09 15:48:35,905 P1303 INFO Load feature_map from json: /root/autodl-tmp/DeepFM_torch/data/Frappe/frappe_x1_47e6e0df/feature_map.json
+2026-12-09 15:48:35,906 P1303 INFO Set column index...
+2026-12-09 15:48:35,906 P1303 INFO Feature specs: {
+    "city": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 235}",
+    "cost": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 4}",
+    "country": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 82}",
+    "daytime": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 9}",
+    "homework": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 5}",
+    "isweekend": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 4}",
+    "item": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 4084}",
+    "user": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 956}",
+    "weather": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 11}",
+    "weekday": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 9}"
+}
+2026-12-09 15:48:37,475 P1303 INFO Total number of parameters: 519961.
+2026-12-09 15:48:37,475 P1303 INFO Loading datasets...
+2026-12-09 15:48:37,549 P1303 INFO Train samples: total/202027, blocks/1
+2026-12-09 15:48:37,564 P1303 INFO Validation samples: total/57722, blocks/1
+2026-12-09 15:48:37,564 P1303 INFO Loading train and validation data done.
+2026-12-09 15:48:37,564 P1303 INFO Start training: 50 batches/epoch
+2026-12-09 15:48:37,564 P1303 INFO ************ Epoch=1 start ************
+2026-12-09 15:48:38,789 P1303 INFO Train loss: 0.464354
+2026-12-09 15:48:38,789 P1303 INFO Evaluation @epoch 1 - batch 50: 
+2026-12-09 15:48:39,106 P1303 INFO [Metrics] AUC: 0.937723
+2026-12-09 15:48:39,107 P1303 INFO Save best model: monitor(max)=0.937723
+2026-12-09 15:48:39,142 P1303 INFO ************ Epoch=1 end ************
+2026-12-09 15:48:39,644 P1303 INFO Train loss: 0.271187
+2026-12-09 15:48:39,644 P1303 INFO Evaluation @epoch 2 - batch 50: 
+2026-12-09 15:48:39,865 P1303 INFO [Metrics] AUC: 0.941295
+2026-12-09 15:48:39,865 P1303 INFO Save best model: monitor(max)=0.941295
+2026-12-09 15:48:39,910 P1303 INFO ************ Epoch=2 end ************
+2026-12-09 15:48:40,442 P1303 INFO Train loss: 0.259540
+2026-12-09 15:48:40,442 P1303 INFO Evaluation @epoch 3 - batch 50: 
+2026-12-09 15:48:40,666 P1303 INFO [Metrics] AUC: 0.942719
+2026-12-09 15:48:40,667 P1303 INFO Save best model: monitor(max)=0.942719
+2026-12-09 15:48:40,710 P1303 INFO ************ Epoch=3 end ************
+2026-12-09 15:48:41,196 P1303 INFO Train loss: 0.246196
+2026-12-09 15:48:41,196 P1303 INFO Evaluation @epoch 4 - batch 50: 
+2026-12-09 15:48:41,439 P1303 INFO [Metrics] AUC: 0.948654
+2026-12-09 15:48:41,440 P1303 INFO Save best model: monitor(max)=0.948654
+2026-12-09 15:48:41,482 P1303 INFO ************ Epoch=4 end ************
+2026-12-09 15:48:41,962 P1303 INFO Train loss: 0.218180
+2026-12-09 15:48:41,962 P1303 INFO Evaluation @epoch 5 - batch 50: 
+2026-12-09 15:48:42,189 P1303 INFO [Metrics] AUC: 0.956086
+2026-12-09 15:48:42,190 P1303 INFO Save best model: monitor(max)=0.956086
+2026-12-09 15:48:42,230 P1303 INFO ************ Epoch=5 end ************
+2026-12-09 15:48:42,736 P1303 INFO Train loss: 0.184530
+2026-12-09 15:48:42,736 P1303 INFO Evaluation @epoch 6 - batch 50: 
+2026-12-09 15:48:42,988 P1303 INFO [Metrics] AUC: 0.962872
+2026-12-09 15:48:42,989 P1303 INFO Save best model: monitor(max)=0.962872
+2026-12-09 15:48:43,030 P1303 INFO ************ Epoch=6 end ************
+2026-12-09 15:48:43,593 P1303 INFO Train loss: 0.158992
+2026-12-09 15:48:43,593 P1303 INFO Evaluation @epoch 7 - batch 50: 
+2026-12-09 15:48:43,878 P1303 INFO [Metrics] AUC: 0.965784
+2026-12-09 15:48:43,879 P1303 INFO Save best model: monitor(max)=0.965784
+2026-12-09 15:48:43,920 P1303 INFO ************ Epoch=7 end ************
+2026-12-09 15:48:44,470 P1303 INFO Train loss: 0.139996
+2026-12-09 15:48:44,470 P1303 INFO Evaluation @epoch 8 - batch 50: 
+2026-12-09 15:48:44,743 P1303 INFO [Metrics] AUC: 0.968420
+2026-12-09 15:48:44,744 P1303 INFO Save best model: monitor(max)=0.968420
+2026-12-09 15:48:44,790 P1303 INFO ************ Epoch=8 end ************
+2026-12-09 15:48:45,276 P1303 INFO Train loss: 0.122074
+2026-12-09 15:48:45,276 P1303 INFO Evaluation @epoch 9 - batch 50: 
+2026-12-09 15:48:45,535 P1303 INFO [Metrics] AUC: 0.970370
+2026-12-09 15:48:45,535 P1303 INFO Save best model: monitor(max)=0.970370
+2026-12-09 15:48:45,575 P1303 INFO ************ Epoch=9 end ************
+2026-12-09 15:48:46,129 P1303 INFO Train loss: 0.107737
+2026-12-09 15:48:46,129 P1303 INFO Evaluation @epoch 10 - batch 50: 
+2026-12-09 15:48:46,355 P1303 INFO [Metrics] AUC: 0.971970
+2026-12-09 15:48:46,357 P1303 INFO Save best model: monitor(max)=0.971970
+2026-12-09 15:48:46,399 P1303 INFO ************ Epoch=10 end ************
+2026-12-09 15:48:47,354 P1303 INFO Train loss: 0.091354
+2026-12-09 15:48:47,354 P1303 INFO Evaluation @epoch 11 - batch 50: 
+2026-12-09 15:48:47,630 P1303 INFO [Metrics] AUC: 0.972857
+2026-12-09 15:48:47,631 P1303 INFO Save best model: monitor(max)=0.972857
+2026-12-09 15:48:47,672 P1303 INFO ************ Epoch=11 end ************
+2026-12-09 15:48:48,294 P1303 INFO Train loss: 0.078388
+2026-12-09 15:48:48,294 P1303 INFO Evaluation @epoch 12 - batch 50: 
+2026-12-09 15:48:48,517 P1303 INFO [Metrics] AUC: 0.973303
+2026-12-09 15:48:48,518 P1303 INFO Save best model: monitor(max)=0.973303
+2026-12-09 15:48:48,556 P1303 INFO ************ Epoch=12 end ************
+2026-12-09 15:48:49,064 P1303 INFO Train loss: 0.069800
+2026-12-09 15:48:49,064 P1303 INFO Evaluation @epoch 13 - batch 50: 
+2026-12-09 15:48:49,284 P1303 INFO [Metrics] AUC: 0.973130
+2026-12-09 15:48:49,285 P1303 INFO Monitor(max)=0.973130 STOP!
+2026-12-09 15:48:49,285 P1303 INFO Reduce learning rate on plateau: 0.000100
+2026-12-09 15:48:49,316 P1303 INFO ************ Epoch=13 end ************
+2026-12-09 15:48:49,901 P1303 INFO Train loss: 0.053008
+2026-12-09 15:48:49,901 P1303 INFO Evaluation @epoch 14 - batch 50: 
+2026-12-09 15:48:50,119 P1303 INFO [Metrics] AUC: 0.974038
+2026-12-09 15:48:50,120 P1303 INFO Save best model: monitor(max)=0.974038
+2026-12-09 15:48:50,159 P1303 INFO ************ Epoch=14 end ************
+2026-12-09 15:48:50,681 P1303 INFO Train loss: 0.047991
+2026-12-09 15:48:50,681 P1303 INFO Evaluation @epoch 15 - batch 50: 
+2026-12-09 15:48:50,901 P1303 INFO [Metrics] AUC: 0.974069
+2026-12-09 15:48:50,902 P1303 INFO Save best model: monitor(max)=0.974069
+2026-12-09 15:48:50,942 P1303 INFO ************ Epoch=15 end ************
+2026-12-09 15:48:51,452 P1303 INFO Train loss: 0.045629
+2026-12-09 15:48:51,453 P1303 INFO Evaluation @epoch 16 - batch 50: 
+2026-12-09 15:48:51,672 P1303 INFO [Metrics] AUC: 0.973955
+2026-12-09 15:48:51,673 P1303 INFO Monitor(max)=0.973955 STOP!
+2026-12-09 15:48:51,673 P1303 INFO Reduce learning rate on plateau: 0.000010
+2026-12-09 15:48:51,708 P1303 INFO ************ Epoch=16 end ************
+2026-12-09 15:48:52,228 P1303 INFO Train loss: 0.043229
+2026-12-09 15:48:52,228 P1303 INFO Evaluation @epoch 17 - batch 50: 
+2026-12-09 15:48:52,457 P1303 INFO [Metrics] AUC: 0.974094
+2026-12-09 15:48:52,457 P1303 INFO Save best model: monitor(max)=0.974094
+2026-12-09 15:48:52,497 P1303 INFO ************ Epoch=17 end ************
+2026-12-09 15:48:53,028 P1303 INFO Train loss: 0.043272
+2026-12-09 15:48:53,029 P1303 INFO Evaluation @epoch 18 - batch 50: 
+2026-12-09 15:48:53,250 P1303 INFO [Metrics] AUC: 0.974104
+2026-12-09 15:48:53,250 P1303 INFO Save best model: monitor(max)=0.974104
+2026-12-09 15:48:53,289 P1303 INFO ************ Epoch=18 end ************
+2026-12-09 15:48:53,824 P1303 INFO Train loss: 0.043054
+2026-12-09 15:48:53,825 P1303 INFO Evaluation @epoch 19 - batch 50: 
+2026-12-09 15:48:54,054 P1303 INFO [Metrics] AUC: 0.974074
+2026-12-09 15:48:54,055 P1303 INFO Monitor(max)=0.974074 STOP!
+2026-12-09 15:48:54,055 P1303 INFO Reduce learning rate on plateau: 0.000001
+2026-12-09 15:48:54,089 P1303 INFO ************ Epoch=19 end ************
+2026-12-09 15:48:54,649 P1303 INFO Train loss: 0.042735
+2026-12-09 15:48:54,650 P1303 INFO Evaluation @epoch 20 - batch 50: 
+2026-12-09 15:48:54,883 P1303 INFO [Metrics] AUC: 0.974078
+2026-12-09 15:48:54,884 P1303 INFO Monitor(max)=0.974078 STOP!
+2026-12-09 15:48:54,884 P1303 INFO Reduce learning rate on plateau: 0.000001
+2026-12-09 15:48:54,884 P1303 INFO ********* Epoch=20 early stop *********
+2026-12-09 15:48:54,917 P1303 INFO Training finished.
+2026-12-09 15:48:54,918 P1303 INFO Load best model: /root/autodl-tmp/DCN_torch/checkpoints/DCN_frappe_x1/frappe_x1_47e6e0df/DCN_frappe_x1.model
+2026-12-09 15:48:54,924 P1303 INFO ****** Validation evaluation ******
+2026-12-09 15:48:55,216 P1303 INFO [Metrics] AUC: 0.974104 - logloss: 0.255773
+2026-12-09 15:48:55,371 P1303 INFO ******** Test evaluation ********
+2026-12-09 15:48:55,372 P1303 INFO Loading datasets...
+2026-12-09 15:48:55,383 P1303 INFO Test samples: total/28860, blocks/1
+2026-12-09 15:48:55,383 P1303 INFO Loading test data done.
+2026-12-09 15:48:55,621 P1303 INFO [Metrics] AUC: 0.972371 - logloss: 0.265972

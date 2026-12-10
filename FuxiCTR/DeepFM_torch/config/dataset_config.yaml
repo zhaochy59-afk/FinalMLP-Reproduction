@@ -1,0 +1,31 @@
+frappe_x1_47e6e0df:
+    data_root: ./data/Frappe/
+    data_format: csv
+    train_data: ./data/Frappe/Frappe_x1/train.csv
+    valid_data: ./data/Frappe/Frappe_x1/valid.csv
+    test_data: ./data/Frappe/Frappe_x1/test.csv
+    feature_cols:
+        - name: [user, item, daytime, weekday, isweekend, homework, cost, weather, country, city]
+          active: true
+          dtype: float
+          type: categorical
+    label_col:
+        name: label
+        dtype: float
+    min_categr_count: 1
+
+movielenslatest_x1_233328b6:
+    data_root: ./data/Movielens/
+    data_format: csv
+    train_data: ./data/Movielens/MovielensLatest_x1/train.csv
+    valid_data: ./data/Movielens/MovielensLatest_x1/valid.csv
+    test_data: ./data/Movielens/MovielensLatest_x1/test.csv
+    feature_cols:
+        - name: [user_id, item_id, tag_id]
+          active: true
+          dtype: float
+          type: categorical
+    label_col:
+        name: label
+        dtype: float
+    min_categr_count: 1

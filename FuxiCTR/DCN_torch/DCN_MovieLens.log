@@ -1,0 +1,142 @@
+2026-12-09 15:53:06,079 P9778 INFO FuxiCTR version: 2.3.9
+2026-12-09 15:53:06,079 P9778 INFO Params: {
+    "batch_norm": "False",
+    "batch_size": "4096",
+    "data_format": "csv",
+    "data_root": "/root/autodl-tmp/DeepFM_torch/data/Movielens",
+    "dataset_id": "movielenslatest_x1_233328b6",
+    "debug_mode": "False",
+    "dnn_activations": "relu",
+    "dnn_hidden_units": "[300, 300, 300]",
+    "early_stop_patience": "2",
+    "embedding_dim": "40",
+    "embedding_regularizer": "0",
+    "epochs": "100",
+    "eval_steps": "None",
+    "feature_cols": "[{'name': ['user_id', 'item_id', 'tag_id'], 'active': True, 'dtype': 'float', 'type': 'categorical'}]",
+    "feature_config": "None",
+    "feature_specs": "None",
+    "gpu": "0",
+    "group_id": "None",
+    "label_col": "{'name': 'label', 'dtype': 'float'}",
+    "learning_rate": "0.001",
+    "loss": "binary_crossentropy",
+    "metrics": "['AUC', 'logloss']",
+    "min_categr_count": "1",
+    "model": "DCN",
+    "model_id": "DCN_movielenslatest_x1",
+    "model_root": "./checkpoints/DCN_movielenslatest_x1/",
+    "monitor": "AUC",
+    "monitor_mode": "max",
+    "net_dropout": "0",
+    "net_regularizer": "0",
+    "num_cross_layers": "3",
+    "num_workers": "3",
+    "optimizer": "adam",
+    "pickle_feature_encoder": "True",
+    "save_best_only": "True",
+    "seed": "2021",
+    "shuffle": "True",
+    "task": "binary_classification",
+    "test_data": "/root/autodl-tmp/DeepFM_torch/data/Movielens/MovielensLatest_x1/test.csv",
+    "train_data": "/root/autodl-tmp/DeepFM_torch/data/Movielens/MovielensLatest_x1/train.csv",
+    "use_features": "None",
+    "valid_data": "/root/autodl-tmp/DeepFM_torch/data/Movielens/MovielensLatest_x1/valid.csv",
+    "verbose": "1"
+}
+2026-12-09 15:53:06,080 P9778 INFO Set up feature processor...
+2026-12-09 15:53:06,080 P9778 WARNING Skip rebuilding /root/autodl-tmp/DeepFM_torch/data/Movielens/movielenslatest_x1_233328b6/feature_map.json. Please delete it manually if rebuilding is required.
+2026-12-09 15:53:06,080 P9778 INFO Load feature_map from json: /root/autodl-tmp/DeepFM_torch/data/Movielens/movielenslatest_x1_233328b6/feature_map.json
+2026-12-09 15:53:06,081 P9778 INFO Set column index...
+2026-12-09 15:53:06,081 P9778 INFO Feature specs: {
+    "item_id": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 23606}",
+    "tag_id": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 49659}",
+    "user_id": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'vocab_size': 16977}"
+}
+2026-12-09 15:53:07,457 P9778 INFO Total number of parameters: 3827721.
+2026-12-09 15:53:07,457 P9778 INFO Loading datasets...
+2026-12-09 15:53:07,574 P9778 INFO Train samples: total/1404801, blocks/1
+2026-12-09 15:53:07,604 P9778 INFO Validation samples: total/401372, blocks/1
+2026-12-09 15:53:07,604 P9778 INFO Loading train and validation data done.
+2026-12-09 15:53:07,604 P9778 INFO Start training: 343 batches/epoch
+2026-12-09 15:53:07,604 P9778 INFO ************ Epoch=1 start ************
+  0%|          | 0/343 [00:00<?, ?it/s]  0%|          | 1/343 [00:00<03:14,  1.76it/s]  6%|▌         | 19/343 [00:00<00:08, 37.47it/s] 11%|█▏        | 39/343 [00:00<00:04, 72.93it/s] 16%|█▋        | 56/343 [00:00<00:02, 95.80it/s] 21%|██        | 72/343 [00:01<00:02, 103.36it/s] 27%|██▋       | 91/343 [00:01<00:02, 124.91it/s] 31%|███▏      | 108/343 [00:01<00:01, 135.59it/s] 37%|███▋      | 128/343 [00:01<00:01, 152.14it/s] 43%|████▎     | 148/343 [00:01<00:01, 164.35it/s] 48%|████▊     | 166/343 [00:01<00:01, 105.98it/s] 54%|█████▎    | 184/343 [00:01<00:01, 120.60it/s] 59%|█████▉    | 203/343 [00:01<00:01, 135.15it/s] 65%|██████▌   | 223/343 [00:02<00:00, 148.97it/s] 71%|███████   | 242/343 [00:02<00:00, 157.80it/s] 76%|███████▌  | 260/343 [00:02<00:00, 157.09it/s] 81%|████████  | 278/343 [00:02<00:00, 162.07it/s] 86%|████████▋ | 296/343 [00:02<00:00, 166.07it/s] 92%|█████████▏| 315/343 [00:02<00:00, 171.77it/s] 98%|█████████▊| 335/343 [00:02<00:00, 178.44it/s]2026-12-09 15:53:10,441 P9778 INFO Train loss: 0.321292
+2026-12-09 15:53:10,442 P9778 INFO Evaluation @epoch 1 - batch 343: 
+
+  0%|          | 0/98 [00:00<?, ?it/s][A
+  1%|          | 1/98 [00:00<00:10,  9.35it/s][A
+ 24%|██▍       | 24/98 [00:00<00:00, 130.40it/s][A
+ 49%|████▉     | 48/98 [00:00<00:00, 177.72it/s][A
+ 72%|███████▏  | 71/98 [00:00<00:00, 197.42it/s][A
+ 95%|█████████▍| 93/98 [00:00<00:00, 201.88it/s][A100%|██████████| 98/98 [00:00<00:00, 171.77it/s]
+2026-12-09 15:53:11,278 P9778 INFO [Metrics] AUC: 0.941843
+2026-12-09 15:53:11,278 P9778 INFO Save best model: monitor(max)=0.941843
+100%|██████████| 343/343 [00:03<00:00, 92.00it/s] 
+2026-12-09 15:53:11,334 P9778 INFO ************ Epoch=1 end ************
+  0%|          | 0/343 [00:00<?, ?it/s]  0%|          | 1/343 [00:00<01:28,  3.85it/s]  1%|          | 4/343 [00:00<00:46,  7.22it/s]  6%|▌         | 21/343 [00:00<00:07, 42.60it/s] 11%|█         | 38/343 [00:00<00:04, 72.46it/s] 16%|█▌        | 55/343 [00:00<00:02, 96.73it/s] 21%|██▏       | 73/343 [00:00<00:02, 117.66it/s] 27%|██▋       | 94/343 [00:01<00:01, 141.28it/s] 33%|███▎      | 114/343 [00:01<00:01, 156.96it/s] 39%|███▉      | 135/343 [00:01<00:01, 169.98it/s] 45%|████▌     | 155/343 [00:01<00:01, 178.18it/s] 51%|█████     | 174/343 [00:01<00:01, 116.55it/s] 57%|█████▋    | 194/343 [00:01<00:01, 133.79it/s] 62%|██████▏   | 214/343 [00:01<00:00, 148.80it/s] 68%|██████▊   | 234/343 [00:02<00:00, 161.22it/s] 74%|███████▍  | 254/343 [00:02<00:00, 169.11it/s] 80%|███████▉  | 273/343 [00:02<00:00, 166.38it/s] 85%|████████▍ | 291/343 [00:02<00:00, 159.95it/s] 91%|█████████ | 311/343 [00:02<00:00, 168.85it/s] 97%|█████████▋| 331/343 [00:02<00:00, 175.31it/s]2026-12-09 15:53:14,084 P9778 INFO Train loss: 0.246648
+2026-12-09 15:53:14,085 P9778 INFO Evaluation @epoch 2 - batch 343: 
+
+  0%|          | 0/98 [00:00<?, ?it/s][A
+  1%|          | 1/98 [00:00<00:13,  7.01it/s][A
+ 24%|██▍       | 24/98 [00:00<00:00, 115.64it/s][A
+ 49%|████▉     | 48/98 [00:00<00:00, 161.72it/s][A
+ 72%|███████▏  | 71/98 [00:00<00:00, 185.96it/s][A
+ 97%|█████████▋| 95/98 [00:00<00:00, 203.48it/s][A100%|██████████| 98/98 [00:00<00:00, 164.24it/s]
+2026-12-09 15:53:14,892 P9778 INFO [Metrics] AUC: 0.948879
+2026-12-09 15:53:14,892 P9778 INFO Save best model: monitor(max)=0.948879
+100%|██████████| 343/343 [00:03<00:00, 93.20it/s] 
+2026-12-09 15:53:15,016 P9778 INFO ************ Epoch=2 end ************
+  0%|          | 0/343 [00:00<?, ?it/s]  0%|          | 1/343 [00:00<01:19,  4.29it/s]  1%|▏         | 5/343 [00:00<00:19, 17.51it/s]  7%|▋         | 25/343 [00:00<00:03, 80.58it/s] 13%|█▎        | 45/343 [00:00<00:02, 118.65it/s] 19%|█▉        | 65/343 [00:00<00:01, 143.27it/s] 25%|██▍       | 85/343 [00:00<00:01, 159.22it/s] 31%|███       | 105/343 [00:00<00:01, 170.55it/s] 36%|███▋      | 125/343 [00:00<00:01, 178.01it/s] 42%|████▏     | 144/343 [00:01<00:01, 181.45it/s] 48%|████▊     | 163/343 [00:01<00:00, 183.50it/s] 53%|█████▎    | 182/343 [00:01<00:01, 115.50it/s] 59%|█████▊    | 201/343 [00:01<00:01, 130.67it/s] 64%|██████▍   | 221/343 [00:01<00:00, 145.72it/s] 70%|███████   | 241/343 [00:01<00:00, 157.48it/s] 76%|███████▌  | 261/343 [00:01<00:00, 166.16it/s] 82%|████████▏ | 280/343 [00:01<00:00, 172.36it/s] 87%|████████▋ | 299/343 [00:02<00:00, 174.62it/s] 93%|█████████▎| 319/343 [00:02<00:00, 179.18it/s] 99%|█████████▊| 338/343 [00:02<00:00, 135.04it/s]2026-12-09 15:53:17,447 P9778 INFO Train loss: 0.187461
+2026-12-09 15:53:17,447 P9778 INFO Evaluation @epoch 3 - batch 343: 
+
+  0%|          | 0/98 [00:00<?, ?it/s][A
+  1%|          | 1/98 [00:00<00:11,  8.75it/s][A
+ 21%|██▏       | 21/98 [00:00<00:00, 112.28it/s][A
+ 44%|████▍     | 43/98 [00:00<00:00, 157.93it/s][A
+ 67%|██████▋   | 66/98 [00:00<00:00, 185.15it/s][A
+ 89%|████████▉ | 87/98 [00:00<00:00, 192.62it/s][A100%|██████████| 98/98 [00:00<00:00, 161.24it/s]
+2026-12-09 15:53:18,284 P9778 INFO [Metrics] AUC: 0.949884
+2026-12-09 15:53:18,285 P9778 INFO Save best model: monitor(max)=0.949884
+100%|██████████| 343/343 [00:03<00:00, 101.89it/s]
+2026-12-09 15:53:18,384 P9778 INFO ************ Epoch=3 end ************
+  0%|          | 0/343 [00:00<?, ?it/s]  0%|          | 1/343 [00:00<01:49,  3.12it/s]  4%|▍         | 14/343 [00:00<00:07, 41.78it/s]  9%|▉         | 32/343 [00:00<00:03, 82.66it/s] 15%|█▌        | 53/343 [00:00<00:02, 119.12it/s] 21%|██▏       | 73/343 [00:00<00:01, 142.55it/s] 27%|██▋       | 93/343 [00:00<00:01, 158.42it/s] 33%|███▎      | 113/343 [00:00<00:01, 170.57it/s] 39%|███▉      | 133/343 [00:01<00:01, 178.91it/s] 45%|████▍     | 153/343 [00:01<00:01, 184.39it/s] 50%|█████     | 173/343 [00:01<00:00, 188.54it/s] 56%|█████▋    | 193/343 [00:01<00:01, 119.24it/s] 62%|██████▏   | 212/343 [00:01<00:00, 133.74it/s] 68%|██████▊   | 232/343 [00:01<00:00, 148.06it/s] 73%|███████▎  | 252/343 [00:01<00:00, 159.34it/s] 79%|███████▉  | 272/343 [00:01<00:00, 168.24it/s] 85%|████████▌ | 292/343 [00:02<00:00, 175.59it/s] 91%|█████████ | 311/343 [00:02<00:00, 177.10it/s] 96%|█████████▌| 330/343 [00:02<00:00, 178.91it/s]2026-12-09 15:53:20,851 P9778 INFO Train loss: 0.125390
+2026-12-09 15:53:20,851 P9778 INFO Evaluation @epoch 4 - batch 343: 
+
+  0%|          | 0/98 [00:00<?, ?it/s][A
+  1%|          | 1/98 [00:00<00:09,  9.76it/s][A
+ 23%|██▎       | 23/98 [00:00<00:00, 130.41it/s][A
+ 47%|████▋     | 46/98 [00:00<00:00, 171.38it/s][A
+ 69%|██████▉   | 68/98 [00:00<00:00, 185.12it/s][A
+ 92%|█████████▏| 90/98 [00:00<00:00, 196.38it/s][A100%|██████████| 98/98 [00:00<00:00, 170.80it/s]
+2026-12-09 15:53:21,637 P9778 INFO [Metrics] AUC: 0.948352
+2026-12-09 15:53:21,637 P9778 INFO Monitor(max)=0.948352 STOP!
+2026-12-09 15:53:21,637 P9778 INFO Reduce learning rate on plateau: 0.000100
+100%|██████████| 343/343 [00:03<00:00, 104.20it/s]
+2026-12-09 15:53:21,676 P9778 INFO ************ Epoch=4 end ************
+  0%|          | 0/343 [00:00<?, ?it/s]  0%|          | 1/343 [00:00<01:13,  4.67it/s]  4%|▍         | 14/343 [00:00<00:06, 53.80it/s]  8%|▊         | 29/343 [00:00<00:03, 87.49it/s] 14%|█▍        | 48/343 [00:00<00:02, 121.46it/s] 20%|█▉        | 68/343 [00:00<00:01, 146.25it/s] 26%|██▌       | 88/343 [00:00<00:01, 161.32it/s] 31%|███▏      | 108/343 [00:00<00:01, 171.79it/s] 37%|███▋      | 128/343 [00:00<00:01, 178.94it/s] 43%|████▎     | 148/343 [00:01<00:01, 184.55it/s] 49%|████▉     | 168/343 [00:01<00:00, 188.38it/s] 55%|█████▍    | 188/343 [00:01<00:01, 103.54it/s] 59%|█████▉    | 204/343 [00:01<00:01, 113.62it/s] 65%|██████▌   | 224/343 [00:01<00:00, 130.83it/s] 71%|███████   | 244/343 [00:01<00:00, 146.22it/s] 77%|███████▋  | 264/343 [00:01<00:00, 158.28it/s] 83%|████████▎ | 284/343 [00:02<00:00, 168.34it/s] 89%|████████▊ | 304/343 [00:02<00:00, 176.29it/s] 94%|█████████▍| 324/343 [00:02<00:00, 181.64it/s]2026-12-09 15:53:24,129 P9778 INFO Train loss: 0.064770
+2026-12-09 15:53:24,130 P9778 INFO Evaluation @epoch 5 - batch 343: 
+
+  0%|          | 0/98 [00:00<?, ?it/s][A
+  1%|          | 1/98 [00:00<00:09,  9.89it/s][A
+ 14%|█▍        | 14/98 [00:00<00:01, 79.96it/s][A
+ 37%|███▋      | 36/98 [00:00<00:00, 143.59it/s][A
+ 61%|██████    | 60/98 [00:00<00:00, 178.11it/s][A
+ 85%|████████▍ | 83/98 [00:00<00:00, 193.54it/s][A100%|██████████| 98/98 [00:00<00:00, 163.93it/s]
+2026-12-09 15:53:24,933 P9778 INFO [Metrics] AUC: 0.947416
+2026-12-09 15:53:24,936 P9778 INFO Monitor(max)=0.947416 STOP!
+2026-12-09 15:53:24,937 P9778 INFO Reduce learning rate on plateau: 0.000010
+2026-12-09 15:53:24,937 P9778 INFO ********* Epoch=5 early stop *********
+100%|█████████▉| 342/343 [00:03<00:00, 103.41it/s]
+2026-12-09 15:53:24,985 P9778 INFO Training finished.
+2026-12-09 15:53:24,985 P9778 INFO Load best model: /root/autodl-tmp/DCN_torch/checkpoints/DCN_movielenslatest_x1/movielenslatest_x1_233328b6/DCN_movielenslatest_x1.model
+/root/miniconda3/lib/python3.12/site-packages/fuxictr/pytorch/models/rank_model.py:271: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  state_dict = torch.load(checkpoint, map_location="cpu")
+2026-12-09 15:53:25,003 P9778 INFO ****** Validation evaluation ******
+  0%|          | 0/98 [00:00<?, ?it/s]  1%|          | 1/98 [00:00<00:11,  8.20it/s] 16%|█▋        | 16/98 [00:00<00:00, 84.51it/s] 38%|███▊      | 37/98 [00:00<00:00, 133.09it/s] 62%|██████▏   | 61/98 [00:00<00:00, 170.14it/s] 86%|████████▌ | 84/98 [00:00<00:00, 189.38it/s]100%|██████████| 98/98 [00:00<00:00, 157.04it/s]
+2026-12-09 15:53:25,903 P9778 INFO [Metrics] AUC: 0.949884 - logloss: 0.270249
+2026-12-09 15:53:26,096 P9778 INFO ******** Test evaluation ********
+2026-12-09 15:53:26,096 P9778 INFO Loading datasets...
+2026-12-09 15:53:26,119 P9778 INFO Test samples: total/200686, blocks/1
+2026-12-09 15:53:26,120 P9778 INFO Loading test data done.
+  0%|          | 0/49 [00:00<?, ?it/s]  2%|▏         | 1/49 [00:00<00:05,  8.92it/s] 41%|████      | 20/49 [00:00<00:00, 106.99it/s] 92%|█████████▏| 45/49 [00:00<00:00, 167.94it/s]100%|██████████| 49/49 [00:00<00:00, 134.75it/s]
+2026-12-09 15:53:26,605 P9778 INFO [Metrics] AUC: 0.950477 - logloss: 0.268291

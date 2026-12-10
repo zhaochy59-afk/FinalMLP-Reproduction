@@ -1,0 +1,101 @@
+INFO:root:Namespace(model_name='DCN', model_mode='CTR')
+INFO:root:--------------------------------------------- BEGIN: 2026-12-09 18:14:59 ---------------------------------------------
+INFO:root:
+===========================================
+ Arguments                  | Values       
+===========================================
+ batch_size                 | 1024        
+ cross_layer_num            | 4           
+ data_appendix              | _context101 
+ dataset                    | MINDSmallCTR
+ dropout                    | 0.8         
+ early_stop                 | 10          
+ emb_size                   | 64          
+ epoch                      | 100         
+ eval_batch_size            | 256         
+ gpu                        | 0           
+ include_item_features      | 1           
+ include_situation_features | 1           
+ include_user_features      | 0           
+ l2                         | 0.0         
+ layers                     | [128,64]    
+ loss_n                     | BCE         
+ lr                         | 0.0005      
+ main_metric                |             
+ num_neg                    | 0           
+ num_workers                | 5           
+ optimizer                  | Adam        
+ random_seed                | 2021        
+ reg_weight                 | 1.0         
+ save_final_results         | 1           
+ test_all                   | 0           
+ topk                       | 5,10,20,50  
+===========================================
+INFO:root:Device: cuda
+INFO:root:Load corpus from ../data/MINDSmallCTR/ContextReader_context101.pkl
+INFO:root:#params: 1614529
+INFO:root:DCNCTR(
+  (loss_fn): BCELoss()
+  (context_embedding): ModuleDict(
+    (i_category_c): Embedding(15, 64)
+    (i_subcategory_c): Embedding(162, 64)
+    (c_day_f): Linear(in_features=1, out_features=64, bias=False)
+    (c_hour_c): Embedding(24, 64)
+    (c_period_c): Embedding(9, 64)
+    (c_weekday_c): Embedding(7, 64)
+    (user_id): Embedding(20597, 64)
+    (item_id): Embedding(3178, 64)
+  )
+  (cross_layer_w): ParameterList(
+      (0): Parameter containing: [torch.float32 of size 512 (cuda:0)]
+      (1): Parameter containing: [torch.float32 of size 512 (cuda:0)]
+      (2): Parameter containing: [torch.float32 of size 512 (cuda:0)]
+      (3): Parameter containing: [torch.float32 of size 512 (cuda:0)]
+  )
+  (cross_layer_b): ParameterList(
+      (0): Parameter containing: [torch.float32 of size 512 (cuda:0)]
+      (1): Parameter containing: [torch.float32 of size 512 (cuda:0)]
+      (2): Parameter containing: [torch.float32 of size 512 (cuda:0)]
+      (3): Parameter containing: [torch.float32 of size 512 (cuda:0)]
+  )
+  (deep_layers): MLP_Block(
+    (mlp): Sequential(
+      (0): Linear(in_features=512, out_features=128, bias=True)
+      (1): BatchNorm1d(128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+      (2): ReLU()
+      (3): Dropout(p=0.8, inplace=False)
+      (4): Linear(in_features=128, out_features=64, bias=True)
+      (5): BatchNorm1d(64, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+      (6): ReLU()
+      (7): Dropout(p=0.8, inplace=False)
+    )
+  )
+  (predict_layer): Linear(in_features=576, out_features=1, bias=True)
+)
+INFO:root:Test Before Training: (AUC@All:0.4971,LOG_LOSS@All:0.6892)
+INFO:root:Optimizer: Adam
+INFO:root:Epoch 1     loss=45.0441 [40.3 s]	dev=(AUC@All:0.6788,LOG_LOSS@All:0.1629) [2.9 s] *
+INFO:root:Epoch 2     loss=2.3714 [39.1 s]	dev=(AUC@All:0.6824,LOG_LOSS@All:0.1628) [2.8 s] *
+INFO:root:Epoch 3     loss=0.1656 [41.2 s]	dev=(AUC@All:0.6810,LOG_LOSS@All:0.1651) [2.9 s]
+INFO:root:Epoch 4     loss=0.1645 [39.9 s]	dev=(AUC@All:0.6801,LOG_LOSS@All:0.1663) [2.9 s]
+INFO:root:Epoch 5     loss=0.1636 [39.1 s]	dev=(AUC@All:0.6786,LOG_LOSS@All:0.1680) [2.9 s]
+INFO:root:Epoch 6     loss=0.1628 [39.9 s]	dev=(AUC@All:0.6820,LOG_LOSS@All:0.1691) [2.8 s]
+INFO:root:Epoch 7     loss=0.1618 [39.4 s]	dev=(AUC@All:0.6809,LOG_LOSS@All:0.1697) [2.8 s]
+INFO:root:Epoch 8     loss=0.1609 [38.1 s]	dev=(AUC@All:0.6824,LOG_LOSS@All:0.1699) [2.8 s]
+INFO:root:Epoch 9     loss=0.1600 [38.4 s]	dev=(AUC@All:0.6792,LOG_LOSS@All:0.1712) [2.7 s]
+INFO:root:Epoch 10    loss=0.1591 [38.9 s]	dev=(AUC@All:0.6807,LOG_LOSS@All:0.1721) [2.7 s]
+INFO:root:Epoch 11    loss=0.1583 [37.8 s]	dev=(AUC@All:0.6797,LOG_LOSS@All:0.1729) [2.7 s]
+INFO:root:Early stop at 11 based on dev result.
+INFO:root:
+Best Iter(dev)=    2	 dev=(AUC@All:0.6824,LOG_LOSS@All:0.1628) [462.7 s] 
+INFO:root:Load model from ../model/DCNCTR/DCNCTR__MINDSmallCTR_context101__2021__lr=0.0005__l2=0.0__emb_size=64__loss_n=BCE__cross_layer_num=4.pt
+INFO:root:
+Dev  After Training: (AUC@All:0.6824,LOG_LOSS@All:0.1628)
+INFO:root:
+Test After Training: (AUC@All:0.6224,LOG_LOSS@All:0.1301)
+INFO:root:Saving CTR prediction results to: ../log/DCNCTR/DCNCTR__MINDSmallCTR_context101__2021__lr=0/rec-DCNCTR-dev.csv
+INFO:root:dev Prediction results saved!
+INFO:root:Saving CTR prediction results to: ../log/DCNCTR/DCNCTR__MINDSmallCTR_context101__2021__lr=0/rec-DCNCTR-test.csv
+INFO:root:test Prediction results saved!
+INFO:root:
+--------------------------------------------- END: 2026-12-09 18:23:05 ---------------------------------------------

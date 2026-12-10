@@ -1,0 +1,179 @@
+2026-12-03 20:46:50,409 P16968 INFO Params: {
+    "batch_size": "4096",
+    "data_format": "csv",
+    "data_root": "./data/Movielens/",
+    "dataset_id": "movielenslatest_x1_233328b6",
+    "debug_mode": "False",
+    "early_stop_patience": "2",
+    "embedding_dim": "10",
+    "embedding_regularizer": "0.01",
+    "epochs": "100",
+    "eval_interval": "1",
+    "feature_cols": "[{'active': True, 'dtype': 'float', 'name': ['user_id', 'item_id', 'tag_id'], 'type': 'categorical'}]",
+    "feature_specs": "None",
+    "fs1_context": "[]",
+    "fs2_context": "[]",
+    "fs_hidden_units": "[800]",
+    "gpu": "0",
+    "group_id": "None",
+    "label_col": "{'dtype': 'float', 'name': 'label'}",
+    "learning_rate": "0.001",
+    "loss": "binary_crossentropy",
+    "metrics": "['AUC', 'logloss']",
+    "min_categr_count": "1",
+    "mlp1_batch_norm": "True",
+    "mlp1_dropout": "0.4",
+    "mlp1_hidden_activations": "relu",
+    "mlp1_hidden_units": "[400]",
+    "mlp2_batch_norm": "True",
+    "mlp2_dropout": "0.2",
+    "mlp2_hidden_activations": "relu",
+    "mlp2_hidden_units": "[800]",
+    "model": "FinalMLP",
+    "model_id": "FinalMLP_movielenslatest_x1_004_498f3e4f",
+    "model_root": "./checkpoints/FinalMLP_movielenslatest_x1/",
+    "monitor": "AUC",
+    "monitor_mode": "max",
+    "net_regularizer": "0",
+    "num_heads": "10",
+    "num_workers": "3",
+    "optimizer": "adam",
+    "ordered_features": "None",
+    "pickle_feature_encoder": "True",
+    "save_best_only": "True",
+    "seed": "2021",
+    "shuffle": "True",
+    "task": "binary_classification",
+    "test_data": "./data/Movielens/MovielensLatest_x1/test.csv",
+    "train_data": "./data/Movielens/MovielensLatest_x1/train.csv",
+    "use_fs": "True",
+    "valid_data": "./data/Movielens/MovielensLatest_x1/valid.csv",
+    "verbose": "1"
+}
+2026-12-03 20:46:50,410 P16968 INFO Set up feature processor...
+2026-12-03 20:46:50,411 P16968 INFO Reading file: ./data/Movielens/MovielensLatest_x1/train.csv
+2026-12-03 20:46:51,142 P16968 INFO Preprocess feature columns...
+2026-12-03 20:46:51,903 P16968 INFO Fit feature processor...
+2026-12-03 20:46:51,903 P16968 INFO Processing column: {'active': True, 'dtype': 'float', 'name': 'user_id', 'type': 'categorical'}
+2026-12-03 20:46:52,234 P16968 INFO Processing column: {'active': True, 'dtype': 'float', 'name': 'item_id', 'type': 'categorical'}
+2026-12-03 20:46:52,546 P16968 INFO Processing column: {'active': True, 'dtype': 'float', 'name': 'tag_id', 'type': 'categorical'}
+2026-12-03 20:46:52,967 P16968 INFO Set column index...
+2026-12-03 20:46:52,967 P16968 INFO Pickle feature_encode: ./data/Movielens/movielenslatest_x1_233328b6/feature_processor.pkl
+2026-12-03 20:46:53,169 P16968 INFO Save feature_vocab to json: ./data/Movielens/movielenslatest_x1_233328b6/feature_vocab.json
+2026-12-03 20:46:53,338 P16968 INFO Save feature_map to json: ./data/Movielens/movielenslatest_x1_233328b6/feature_map.json
+2026-12-03 20:46:53,338 P16968 INFO Set feature processor done.
+2026-12-03 20:46:53,338 P16968 INFO Transform feature columns...
+2026-12-03 20:46:54,610 P16968 INFO Saving data to h5: ./data/Movielens/movielenslatest_x1_233328b6/train.h5
+2026-12-03 20:46:54,789 P16968 INFO Reading file: ./data/Movielens/MovielensLatest_x1/valid.csv
+2026-12-03 20:46:54,980 P16968 INFO Preprocess feature columns...
+2026-12-03 20:46:55,190 P16968 INFO Transform feature columns...
+2026-12-03 20:46:55,549 P16968 INFO Saving data to h5: ./data/Movielens/movielenslatest_x1_233328b6/valid.h5
+2026-12-03 20:46:55,640 P16968 INFO Reading file: ./data/Movielens/MovielensLatest_x1/test.csv
+2026-12-03 20:46:55,732 P16968 INFO Preprocess feature columns...
+2026-12-03 20:46:55,834 P16968 INFO Transform feature columns...
+2026-12-03 20:46:56,016 P16968 INFO Saving data to h5: ./data/Movielens/movielenslatest_x1_233328b6/test.h5
+2026-12-03 20:46:56,091 P16968 INFO Transform csv data to h5 done.
+2026-12-03 20:46:56,091 P16968 INFO Load feature_map from json: ./data/Movielens/movielenslatest_x1_233328b6/feature_map.json
+2026-12-03 20:46:56,092 P16968 INFO Set column index...
+2026-12-03 20:46:56,092 P16968 INFO Feature specs: {
+    "item_id": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'oov_idx': 23605, 'vocab_size': 23606}",
+    "tag_id": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'oov_idx': 49658, 'vocab_size': 49659}",
+    "user_id": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'oov_idx': 16976, 'vocab_size': 16977}"
+}
+2026-12-03 20:46:57,311 P16968 INFO Total number of parameters: 1040902.
+2026-12-03 20:46:57,311 P16968 INFO Loading data...
+2026-12-03 20:46:57,311 P16968 INFO Loading data from h5: ./data/Movielens/movielenslatest_x1_233328b6/train.h5
+2026-12-03 20:46:57,383 P16968 INFO Train samples: total/1404801, blocks/1
+2026-12-03 20:46:57,383 P16968 INFO Loading data from h5: ./data/Movielens/movielenslatest_x1_233328b6/valid.h5
+2026-12-03 20:46:57,402 P16968 INFO Validation samples: total/401372, blocks/1
+2026-12-03 20:46:57,402 P16968 INFO Loading train and validation data done.
+2026-12-03 20:46:57,402 P16968 INFO Start training: 343 batches/epoch
+2026-12-03 20:46:57,402 P16968 INFO ************ Epoch=1 start ************
+2026-12-03 20:47:01,761 P16968 INFO Train loss: 0.388397
+2026-12-03 20:47:01,761 P16968 INFO Evaluation @epoch 1 - batch 343: 
+2026-12-03 20:47:02,837 P16968 INFO [Metrics] AUC: 0.940822
+2026-12-03 20:47:02,838 P16968 INFO Save best model: monitor(max)=0.940822
+2026-12-03 20:47:02,878 P16968 INFO ************ Epoch=1 end ************
+2026-12-03 20:47:06,629 P16968 INFO Train loss: 0.378885
+2026-12-03 20:47:06,629 P16968 INFO Evaluation @epoch 2 - batch 343: 
+2026-12-03 20:47:07,673 P16968 INFO [Metrics] AUC: 0.947456
+2026-12-03 20:47:07,673 P16968 INFO Save best model: monitor(max)=0.947456
+2026-12-03 20:47:07,725 P16968 INFO ************ Epoch=2 end ************
+2026-12-03 20:47:11,377 P16968 INFO Train loss: 0.379957
+2026-12-03 20:47:11,377 P16968 INFO Evaluation @epoch 3 - batch 343: 
+2026-12-03 20:47:12,511 P16968 INFO [Metrics] AUC: 0.950974
+2026-12-03 20:47:12,511 P16968 INFO Save best model: monitor(max)=0.950974
+2026-12-03 20:47:12,562 P16968 INFO ************ Epoch=3 end ************
+2026-12-03 20:47:16,392 P16968 INFO Train loss: 0.377757
+2026-12-03 20:47:16,392 P16968 INFO Evaluation @epoch 4 - batch 343: 
+2026-12-03 20:47:17,433 P16968 INFO [Metrics] AUC: 0.952644
+2026-12-03 20:47:17,433 P16968 INFO Save best model: monitor(max)=0.952644
+2026-12-03 20:47:17,486 P16968 INFO ************ Epoch=4 end ************
+2026-12-03 20:47:21,215 P16968 INFO Train loss: 0.376229
+2026-12-03 20:47:21,215 P16968 INFO Evaluation @epoch 5 - batch 343: 
+2026-12-03 20:47:22,247 P16968 INFO [Metrics] AUC: 0.954205
+2026-12-03 20:47:22,247 P16968 INFO Save best model: monitor(max)=0.954205
+2026-12-03 20:47:22,297 P16968 INFO ************ Epoch=5 end ************
+2026-12-03 20:47:26,024 P16968 INFO Train loss: 0.374188
+2026-12-03 20:47:26,025 P16968 INFO Evaluation @epoch 6 - batch 343: 
+2026-12-03 20:47:27,070 P16968 INFO [Metrics] AUC: 0.955163
+2026-12-03 20:47:27,070 P16968 INFO Save best model: monitor(max)=0.955163
+2026-12-03 20:47:27,122 P16968 INFO ************ Epoch=6 end ************
+2026-12-03 20:47:30,861 P16968 INFO Train loss: 0.373231
+2026-12-03 20:47:30,861 P16968 INFO Evaluation @epoch 7 - batch 343: 
+2026-12-03 20:47:31,897 P16968 INFO [Metrics] AUC: 0.956039
+2026-12-03 20:47:31,898 P16968 INFO Save best model: monitor(max)=0.956039
+2026-12-03 20:47:31,955 P16968 INFO ************ Epoch=7 end ************
+2026-12-03 20:47:35,633 P16968 INFO Train loss: 0.371224
+2026-12-03 20:47:35,633 P16968 INFO Evaluation @epoch 8 - batch 343: 
+2026-12-03 20:47:36,669 P16968 INFO [Metrics] AUC: 0.956291
+2026-12-03 20:47:36,669 P16968 INFO Save best model: monitor(max)=0.956291
+2026-12-03 20:47:36,728 P16968 INFO ************ Epoch=8 end ************
+2026-12-03 20:47:40,399 P16968 INFO Train loss: 0.370707
+2026-12-03 20:47:40,399 P16968 INFO Evaluation @epoch 9 - batch 343: 
+2026-12-03 20:47:41,454 P16968 INFO [Metrics] AUC: 0.957332
+2026-12-03 20:47:41,454 P16968 INFO Save best model: monitor(max)=0.957332
+2026-12-03 20:47:41,506 P16968 INFO ************ Epoch=9 end ************
+2026-12-03 20:47:45,274 P16968 INFO Train loss: 0.369442
+2026-12-03 20:47:45,274 P16968 INFO Evaluation @epoch 10 - batch 343: 
+2026-12-03 20:47:46,337 P16968 INFO [Metrics] AUC: 0.957008
+2026-12-03 20:47:46,337 P16968 INFO Monitor(max)=0.957008 STOP!
+2026-12-03 20:47:46,337 P16968 INFO Reduce learning rate on plateau: 0.000100
+2026-12-03 20:47:46,376 P16968 INFO ************ Epoch=10 end ************
+2026-12-03 20:47:50,086 P16968 INFO Train loss: 0.268726
+2026-12-03 20:47:50,086 P16968 INFO Evaluation @epoch 11 - batch 343: 
+2026-12-03 20:47:51,134 P16968 INFO [Metrics] AUC: 0.968913
+2026-12-03 20:47:51,135 P16968 INFO Save best model: monitor(max)=0.968913
+2026-12-03 20:47:51,189 P16968 INFO ************ Epoch=11 end ************
+2026-12-03 20:47:54,982 P16968 INFO Train loss: 0.185837
+2026-12-03 20:47:54,982 P16968 INFO Evaluation @epoch 12 - batch 343: 
+2026-12-03 20:47:56,099 P16968 INFO [Metrics] AUC: 0.971322
+2026-12-03 20:47:56,100 P16968 INFO Save best model: monitor(max)=0.971322
+2026-12-03 20:47:56,158 P16968 INFO ************ Epoch=12 end ************
+2026-12-03 20:47:59,977 P16968 INFO Train loss: 0.143583
+2026-12-03 20:47:59,977 P16968 INFO Evaluation @epoch 13 - batch 343: 
+2026-12-03 20:48:01,054 P16968 INFO [Metrics] AUC: 0.971341
+2026-12-03 20:48:01,055 P16968 INFO Save best model: monitor(max)=0.971341
+2026-12-03 20:48:01,116 P16968 INFO ************ Epoch=13 end ************
+2026-12-03 20:48:04,990 P16968 INFO Train loss: 0.119260
+2026-12-03 20:48:04,991 P16968 INFO Evaluation @epoch 14 - batch 343: 
+2026-12-03 20:48:06,096 P16968 INFO [Metrics] AUC: 0.970484
+2026-12-03 20:48:06,096 P16968 INFO Monitor(max)=0.970484 STOP!
+2026-12-03 20:48:06,096 P16968 INFO Reduce learning rate on plateau: 0.000010
+2026-12-03 20:48:06,141 P16968 INFO ************ Epoch=14 end ************
+2026-12-03 20:48:10,046 P16968 INFO Train loss: 0.094461
+2026-12-03 20:48:10,046 P16968 INFO Evaluation @epoch 15 - batch 343: 
+2026-12-03 20:48:11,121 P16968 INFO [Metrics] AUC: 0.970911
+2026-12-03 20:48:11,121 P16968 INFO Monitor(max)=0.970911 STOP!
+2026-12-03 20:48:11,121 P16968 INFO Reduce learning rate on plateau: 0.000001
+2026-12-03 20:48:11,121 P16968 INFO ********* Epoch==15 early stop *********
+2026-12-03 20:48:11,161 P16968 INFO Training finished.
+2026-12-03 20:48:11,161 P16968 INFO Load best model: /root/autodl-tmp/FinalMLP-main/checkpoints/FinalMLP_movielenslatest_x1/movielenslatest_x1_233328b6/FinalMLP_movielenslatest_x1_004_498f3e4f.model
+2026-12-03 20:48:11,169 P16968 INFO ****** Validation evaluation ******
+2026-12-03 20:48:12,362 P16968 INFO [Metrics] AUC: 0.971341 - logloss: 0.211621
+2026-12-03 20:48:12,518 P16968 INFO ******** Test evaluation ********
+2026-12-03 20:48:12,518 P16968 INFO Loading data...
+2026-12-03 20:48:12,518 P16968 INFO Loading data from h5: ./data/Movielens/movielenslatest_x1_233328b6/test.h5
+2026-12-03 20:48:12,526 P16968 INFO Test samples: total/200686, blocks/1
+2026-12-03 20:48:12,527 P16968 INFO Loading test data done.
+2026-12-03 20:48:13,124 P16968 INFO [Metrics] AUC: 0.971265 - logloss: 0.211790

@@ -1,0 +1,170 @@
+2026-12-03 20:13:01,133 P9340 INFO Params: {
+    "batch_size": "4096",
+    "data_format": "csv",
+    "data_root": "./data/Frappe/",
+    "dataset_id": "frappe_x1_47e6e0df",
+    "debug_mode": "False",
+    "early_stop_patience": "2",
+    "embedding_dim": "10",
+    "embedding_regularizer": "0.05",
+    "epochs": "100",
+    "eval_interval": "1",
+    "feature_cols": "[{'active': True, 'dtype': 'float', 'name': ['user', 'item', 'daytime', 'weekday', 'isweekend', 'homework', 'cost', 'weather', 'country', 'city'], 'type': 'categorical'}]",
+    "feature_specs": "None",
+    "fs1_context": "['user']",
+    "fs2_context": "['item']",
+    "fs_hidden_units": "[400]",
+    "gpu": "0",
+    "group_id": "None",
+    "label_col": "{'dtype': 'float', 'name': 'label'}",
+    "learning_rate": "0.001",
+    "loss": "binary_crossentropy",
+    "metrics": "['AUC', 'logloss']",
+    "min_categr_count": "1",
+    "mlp1_batch_norm": "True",
+    "mlp1_dropout": "0.4",
+    "mlp1_hidden_activations": "relu",
+    "mlp1_hidden_units": "[400]",
+    "mlp2_batch_norm": "True",
+    "mlp2_dropout": "0.4",
+    "mlp2_hidden_activations": "relu",
+    "mlp2_hidden_units": "[100]",
+    "model": "FinalMLP",
+    "model_id": "FinalMLP_frappe_x1_004_e1ab402f",
+    "model_root": "./checkpoints/FinalMLP_frappe_x1/",
+    "monitor": "AUC",
+    "monitor_mode": "max",
+    "net_regularizer": "0",
+    "num_heads": "5",
+    "num_workers": "3",
+    "optimizer": "adam",
+    "ordered_features": "None",
+    "pickle_feature_encoder": "True",
+    "save_best_only": "True",
+    "seed": "2021",
+    "shuffle": "True",
+    "task": "binary_classification",
+    "test_data": "./data/Frappe/Frappe_x1/test.csv",
+    "train_data": "./data/Frappe/Frappe_x1/train.csv",
+    "use_fs": "True",
+    "valid_data": "./data/Frappe/Frappe_x1/valid.csv",
+    "verbose": "1"
+}
+2026-12-03 20:13:01,134 P9340 INFO Set up feature processor...
+2026-12-03 20:13:01,134 P9340 WARNING Skip rebuilding ./data/Frappe/frappe_x1_47e6e0df/feature_map.json. Please delete it manually if rebuilding is required.
+2026-12-03 20:13:01,134 P9340 INFO Load feature_map from json: ./data/Frappe/frappe_x1_47e6e0df/feature_map.json
+2026-12-03 20:13:01,134 P9340 INFO Set column index...
+2026-12-03 20:13:01,135 P9340 INFO Feature specs: {
+    "city": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'oov_idx': 234, 'vocab_size': 235}",
+    "cost": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'oov_idx': 3, 'vocab_size': 4}",
+    "country": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'oov_idx': 81, 'vocab_size': 82}",
+    "daytime": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'oov_idx': 8, 'vocab_size': 9}",
+    "homework": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'oov_idx': 4, 'vocab_size': 5}",
+    "isweekend": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'oov_idx': 3, 'vocab_size': 4}",
+    "item": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'oov_idx': 4083, 'vocab_size': 4084}",
+    "user": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'oov_idx': 955, 'vocab_size': 956}",
+    "weather": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'oov_idx': 10, 'vocab_size': 11}",
+    "weekday": "{'source': '', 'type': 'categorical', 'padding_idx': 0, 'oov_idx': 8, 'vocab_size': 9}"
+}
+2026-12-03 20:13:02,675 P9340 INFO Total number of parameters: 253392.
+2026-12-03 20:13:02,675 P9340 INFO Loading data...
+2026-12-03 20:13:02,675 P9340 INFO Loading data from h5: ./data/Frappe/frappe_x1_47e6e0df/train.h5
+2026-12-03 20:13:02,713 P9340 INFO Train samples: total/202027, blocks/1
+2026-12-03 20:13:02,714 P9340 INFO Loading data from h5: ./data/Frappe/frappe_x1_47e6e0df/valid.h5
+2026-12-03 20:13:02,726 P9340 INFO Validation samples: total/57722, blocks/1
+2026-12-03 20:13:02,726 P9340 INFO Loading train and validation data done.
+2026-12-03 20:13:02,727 P9340 INFO Start training: 50 batches/epoch
+2026-12-03 20:13:02,727 P9340 INFO ************ Epoch=1 start ************
+2026-12-03 20:13:04,117 P9340 INFO Train loss: 0.371067
+2026-12-03 20:13:04,118 P9340 INFO Evaluation @epoch 1 - batch 50: 
+2026-12-03 20:13:04,408 P9340 INFO [Metrics] AUC: 0.943580
+2026-12-03 20:13:04,409 P9340 INFO Save best model: monitor(max)=0.943580
+2026-12-03 20:13:04,446 P9340 INFO ************ Epoch=1 end ************
+2026-12-03 20:13:05,273 P9340 INFO Train loss: 0.264519
+2026-12-03 20:13:05,273 P9340 INFO Evaluation @epoch 2 - batch 50: 
+2026-12-03 20:13:05,611 P9340 INFO [Metrics] AUC: 0.967033
+2026-12-03 20:13:05,612 P9340 INFO Save best model: monitor(max)=0.967033
+2026-12-03 20:13:05,655 P9340 INFO ************ Epoch=2 end ************
+2026-12-03 20:13:06,417 P9340 INFO Train loss: 0.222701
+2026-12-03 20:13:06,417 P9340 INFO Evaluation @epoch 3 - batch 50: 
+2026-12-03 20:13:06,706 P9340 INFO [Metrics] AUC: 0.975219
+2026-12-03 20:13:06,707 P9340 INFO Save best model: monitor(max)=0.975219
+2026-12-03 20:13:06,751 P9340 INFO ************ Epoch=3 end ************
+2026-12-03 20:13:07,541 P9340 INFO Train loss: 0.206665
+2026-12-03 20:13:07,541 P9340 INFO Evaluation @epoch 4 - batch 50: 
+2026-12-03 20:13:07,832 P9340 INFO [Metrics] AUC: 0.978287
+2026-12-03 20:13:07,833 P9340 INFO Save best model: monitor(max)=0.978287
+2026-12-03 20:13:07,876 P9340 INFO ************ Epoch=4 end ************
+2026-12-03 20:13:08,769 P9340 INFO Train loss: 0.195383
+2026-12-03 20:13:08,770 P9340 INFO Evaluation @epoch 5 - batch 50: 
+2026-12-03 20:13:09,078 P9340 INFO [Metrics] AUC: 0.979772
+2026-12-03 20:13:09,078 P9340 INFO Save best model: monitor(max)=0.979772
+2026-12-03 20:13:09,122 P9340 INFO ************ Epoch=5 end ************
+2026-12-03 20:13:09,880 P9340 INFO Train loss: 0.187896
+2026-12-03 20:13:09,880 P9340 INFO Evaluation @epoch 6 - batch 50: 
+2026-12-03 20:13:10,193 P9340 INFO [Metrics] AUC: 0.980763
+2026-12-03 20:13:10,194 P9340 INFO Save best model: monitor(max)=0.980763
+2026-12-03 20:13:10,236 P9340 INFO ************ Epoch=6 end ************
+2026-12-03 20:13:11,050 P9340 INFO Train loss: 0.183155
+2026-12-03 20:13:11,050 P9340 INFO Evaluation @epoch 7 - batch 50: 
+2026-12-03 20:13:11,362 P9340 INFO [Metrics] AUC: 0.980580
+2026-12-03 20:13:11,363 P9340 INFO Monitor(max)=0.980580 STOP!
+2026-12-03 20:13:11,363 P9340 INFO Reduce learning rate on plateau: 0.000100
+2026-12-03 20:13:11,404 P9340 INFO ************ Epoch=7 end ************
+2026-12-03 20:13:12,175 P9340 INFO Train loss: 0.153268
+2026-12-03 20:13:12,176 P9340 INFO Evaluation @epoch 8 - batch 50: 
+2026-12-03 20:13:12,497 P9340 INFO [Metrics] AUC: 0.983061
+2026-12-03 20:13:12,498 P9340 INFO Save best model: monitor(max)=0.983061
+2026-12-03 20:13:12,541 P9340 INFO ************ Epoch=8 end ************
+2026-12-03 20:13:13,314 P9340 INFO Train loss: 0.132092
+2026-12-03 20:13:13,315 P9340 INFO Evaluation @epoch 9 - batch 50: 
+2026-12-03 20:13:13,621 P9340 INFO [Metrics] AUC: 0.984177
+2026-12-03 20:13:13,622 P9340 INFO Save best model: monitor(max)=0.984177
+2026-12-03 20:13:13,667 P9340 INFO ************ Epoch=9 end ************
+2026-12-03 20:13:14,437 P9340 INFO Train loss: 0.119844
+2026-12-03 20:13:14,437 P9340 INFO Evaluation @epoch 10 - batch 50: 
+2026-12-03 20:13:14,760 P9340 INFO [Metrics] AUC: 0.984777
+2026-12-03 20:13:14,760 P9340 INFO Save best model: monitor(max)=0.984777
+2026-12-03 20:13:14,807 P9340 INFO ************ Epoch=10 end ************
+2026-12-03 20:13:15,597 P9340 INFO Train loss: 0.111590
+2026-12-03 20:13:15,597 P9340 INFO Evaluation @epoch 11 - batch 50: 
+2026-12-03 20:13:15,903 P9340 INFO [Metrics] AUC: 0.985049
+2026-12-03 20:13:15,904 P9340 INFO Save best model: monitor(max)=0.985049
+2026-12-03 20:13:15,949 P9340 INFO ************ Epoch=11 end ************
+2026-12-03 20:13:16,812 P9340 INFO Train loss: 0.105395
+2026-12-03 20:13:16,812 P9340 INFO Evaluation @epoch 12 - batch 50: 
+2026-12-03 20:13:17,137 P9340 INFO [Metrics] AUC: 0.985272
+2026-12-03 20:13:17,137 P9340 INFO Save best model: monitor(max)=0.985272
+2026-12-03 20:13:17,181 P9340 INFO ************ Epoch=12 end ************
+2026-12-03 20:13:18,010 P9340 INFO Train loss: 0.100278
+2026-12-03 20:13:18,011 P9340 INFO Evaluation @epoch 13 - batch 50: 
+2026-12-03 20:13:18,405 P9340 INFO [Metrics] AUC: 0.985343
+2026-12-03 20:13:18,405 P9340 INFO Save best model: monitor(max)=0.985343
+2026-12-03 20:13:18,449 P9340 INFO ************ Epoch=13 end ************
+2026-12-03 20:13:19,241 P9340 INFO Train loss: 0.095845
+2026-12-03 20:13:19,241 P9340 INFO Evaluation @epoch 14 - batch 50: 
+2026-12-03 20:13:19,533 P9340 INFO [Metrics] AUC: 0.985386
+2026-12-03 20:13:19,533 P9340 INFO Save best model: monitor(max)=0.985386
+2026-12-03 20:13:19,580 P9340 INFO ************ Epoch=14 end ************
+2026-12-03 20:13:20,439 P9340 INFO Train loss: 0.091800
+2026-12-03 20:13:20,439 P9340 INFO Evaluation @epoch 15 - batch 50: 
+2026-12-03 20:13:20,729 P9340 INFO [Metrics] AUC: 0.985328
+2026-12-03 20:13:20,730 P9340 INFO Monitor(max)=0.985328 STOP!
+2026-12-03 20:13:20,730 P9340 INFO Reduce learning rate on plateau: 0.000010
+2026-12-03 20:13:20,769 P9340 INFO ************ Epoch=15 end ************
+2026-12-03 20:13:21,560 P9340 INFO Train loss: 0.086449
+2026-12-03 20:13:21,560 P9340 INFO Evaluation @epoch 16 - batch 50: 
+2026-12-03 20:13:21,851 P9340 INFO [Metrics] AUC: 0.985316
+2026-12-03 20:13:21,851 P9340 INFO Monitor(max)=0.985316 STOP!
+2026-12-03 20:13:21,852 P9340 INFO Reduce learning rate on plateau: 0.000001
+2026-12-03 20:13:21,852 P9340 INFO ********* Epoch==16 early stop *********
+2026-12-03 20:13:21,890 P9340 INFO Training finished.
+2026-12-03 20:13:21,890 P9340 INFO Load best model: /root/autodl-tmp/FinalMLP-main/checkpoints/FinalMLP_frappe_x1/frappe_x1_47e6e0df/FinalMLP_frappe_x1_004_e1ab402f.model
+2026-12-03 20:13:21,896 P9340 INFO ****** Validation evaluation ******
+2026-12-03 20:13:22,213 P9340 INFO [Metrics] AUC: 0.985386 - logloss: 0.144608
+2026-12-03 20:13:22,380 P9340 INFO ******** Test evaluation ********
+2026-12-03 20:13:22,381 P9340 INFO Loading data...
+2026-12-03 20:13:22,381 P9340 INFO Loading data from h5: ./data/Frappe/frappe_x1_47e6e0df/test.h5
+2026-12-03 20:13:22,389 P9340 INFO Test samples: total/28860, blocks/1
+2026-12-03 20:13:22,389 P9340 INFO Loading test data done.
+2026-12-03 20:13:22,673 P9340 INFO [Metrics] AUC: 0.984612 - logloss: 0.149762
